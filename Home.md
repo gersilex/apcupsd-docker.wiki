@@ -1,1 +1,1 @@
-[FAQ]
+[See the FAQ](FAQ)
